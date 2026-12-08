@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Campus Resource Booking</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <main class="shell">
+      <header>
+        <p class="eyebrow">Babcock University</p>
+        <h1>Campus Resource Booking</h1>
+      </header>
+
+      <section class="grid">
+        <aside class="panel">
+          <h2>New booking</h2>
+          <form id="booking-form">
+            <label>Resource
+              <select id="resource" required></select>
+            </label>
+            <label>Your name
+              <input id="requester" required maxlength="80">
+            </label>
+            <label>Purpose
+              <input id="purpose" required maxlength="160">
+            </label>
+            <label>Start
+              <input id="start" type="datetime-local" required>
+            </label>
+            <label>End
+              <input id="end" type="datetime-local" required>
+            </label>
+            <button type="submit">Book resource</button>
+            <p id="message" role="status"></p>
+          </form>
+        </aside>
+
+        <section>
+          <div class="section-heading">
+            <h2>Resources</h2>
+            <span id="resource-count"></span>
+          </div>
+          <div id="resource-list" class="cards"></div>
+
+          <div class="section-heading bookings-heading">
+            <h2>Active bookings</h2>
+          </div>
+          <div id="booking-list"></div>
+        </section>
+      </section>
+    </main>
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>
